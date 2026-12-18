@@ -7,6 +7,11 @@
 ## Description
 Ressources et outils de gestion pour les systèmes Xbox.
 
+## Ressources disponibles
+
+- [Guide de démarrage](docs/DEMARRER.md) : projets officiels xemu pour la Xbox d'origine et Xenia pour la Xbox 360, avec leurs limites.
+- [Ressources et licences](RESSOURCES.md) : références aux projets et documents de licence.
+
 ## Domaines / Métiers / Consoles concernés
 - Xbox
 - Xbox 360
@@ -22,7 +27,7 @@ Ressources et outils de gestion pour les systèmes Xbox.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide et références disponibles; inventaire et configuration automatiques restent prévus.
 
 ## Classement et suivi
 
@@ -44,5 +49,5 @@ Ressources et outils de gestion pour les systèmes Xbox.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Les outils d'inventaire et de configuration automatiques restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
