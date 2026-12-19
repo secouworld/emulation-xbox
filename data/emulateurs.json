@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "cxbx",
+    "nom": "Cxbx-Reloaded",
+    "famille": "Xbox",
+    "site": "https://cxbx-reloaded.co.uk/",
+    "depot": "https://github.com/Cxbx-Reloaded/Cxbx-Reloaded",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Xbox originale (exécutables)"
+  },
+  {
+    "slug": "xemu",
+    "nom": "xemu",
+    "famille": "Xbox",
+    "site": "https://xemu.app/",
+    "depot": "https://github.com/xemu-project/xemu",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Xbox originale"
+  },
+  {
+    "slug": "xenia",
+    "nom": "Xenia",
+    "famille": "Xbox",
+    "site": "https://xenia.jp/",
+    "depot": "https://github.com/xenia-project/xenia",
+    "licence": "BSD-3-Clause",
+    "plateformes": [
+      "Windows"
+    ],
+    "systemes": "Xbox 360"
+  }
+]
